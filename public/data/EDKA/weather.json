@@ -1,24 +1,24 @@
 {
   "icao": "EDKA",
-  "fetchedAt": "2026-11-29T04:31:39.956Z",
+  "fetchedAt": "2026-11-29T06:11:44.112Z",
   "ok": true,
   "error": null,
   "metar": {
-    "raw": "EDKA 290420Z AUTO 07003KT 030V100 9999 ///////// 00/M03 Q1022",
-    "obsTime": "2026-11-29T04:31:00.000Z",
+    "raw": "EDKA 290550Z AUTO 10006KT 9999 ///////// 00/M02 Q1021",
+    "obsTime": "2026-11-29T06:11:00.000Z",
     "source": "wetter-edka.de (on-field AWS, unofficial)",
     "flightCategory": null,
-    "windDirDeg": 70,
-    "windSpeedKt": 3,
+    "windDirDeg": 100,
+    "windSpeedKt": 6,
     "windGustKt": null,
     "visibilitySM": 10,
     "tempC": 0,
-    "dewpointC": -3,
-    "altimeterHpa": 1022,
+    "dewpointC": -2,
+    "altimeterHpa": 1021,
     "clouds": []
   },
   "taf": {
-    "raw": "TAF EHBK 282321Z 2900/3006 13005KT CAVOK TEMPO 2910/2912 7000 RA BECMG 2912/2915 4000 BR -RA BKN006 BECMG 2915/2918 2000 BR -DZ BKN002 BECMG 2920/2923 0800 FG BKN000 BECMG 3003/3006 4000 BR SCT002",
+    "raw": "TAF EHBK 290524Z 2906/3012 13005KT CAVOK TEMPO 2910/2912 7000 RA BECMG 2912/2915 4000 BR -RA BKN006 BECMG 2915/2918 2000 BR -DZ BKN002 BECMG 2920/2923 0800 FG BKN000 BECMG 3003/3006 4000 BR SCT002 BECMG 3006/3009 8000 NSW SCT015 PROB30 3006/3012 1200 BR BKN003",
     "source": "aviationweather.gov Data API (EHBK)"
   }
 }
