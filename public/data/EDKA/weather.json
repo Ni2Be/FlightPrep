@@ -1,24 +1,24 @@
 {
   "icao": "EDKA",
-  "fetchedAt": "2026-12-01T10:36:21.940Z",
+  "fetchedAt": "2026-12-01T12:14:05.618Z",
   "ok": true,
-  "error": "Couldn't find the METAR line on wetter-edka.de — page layout may have changed.",
+  "error": null,
   "metar": {
-    "raw": "METAR EHBK 011025Z AUTO 18013KT 9999 NSC 06/01 Q1025 NOSIG",
-    "obsTime": "2026-12-01T10:25:00.000Z",
-    "source": "aviationweather.gov Data API (EHBK)",
-    "tempC": 6,
-    "dewpointC": 1,
-    "windDirDeg": 180,
-    "windSpeedKt": 13,
+    "raw": "EDKA 011150Z AUTO 09006KT 9999 ///////// 05/04 Q1025",
+    "obsTime": "2026-12-01T12:13:00.000Z",
+    "source": "wetter-edka.de (on-field AWS, unofficial)",
+    "flightCategory": null,
+    "windDirDeg": 90,
+    "windSpeedKt": 6,
     "windGustKt": null,
-    "visibilitySM": 6,
+    "visibilitySM": 10,
+    "tempC": 5,
+    "dewpointC": 4,
     "altimeterHpa": 1025,
-    "flightCategory": "VFR",
     "clouds": []
   },
   "taf": {
-    "raw": "TAF EHBK 010502Z 0106/0212 19009KT CAVOK PROB30 TEMPO 0201/0206 7000 -RADZ BKN014",
+    "raw": "TAF EHBK 011105Z 0112/0218 20009KT CAVOK PROB30 TEMPO 0200/0208 7000 -RADZ BKN014",
     "source": "aviationweather.gov Data API (EHBK)"
   }
 }
