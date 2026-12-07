@@ -1,24 +1,24 @@
 {
   "icao": "EDKA",
-  "fetchedAt": "2026-12-07T04:34:44.230Z",
+  "fetchedAt": "2026-12-07T06:16:46.707Z",
   "ok": true,
   "error": null,
   "metar": {
-    "raw": "EDKA 070420Z AUTO 09005KT 3500 BR ///////// M02/M02 Q1040",
-    "obsTime": "2026-12-07T04:34:00.000Z",
+    "raw": "EDKA 070550Z AUTO 11005KT 080V140 2800 BR ///////// M02/M03 Q1039",
+    "obsTime": "2026-12-07T06:16:00.000Z",
     "source": "wetter-edka.de (on-field AWS, unofficial)",
     "flightCategory": null,
-    "windDirDeg": 90,
+    "windDirDeg": 110,
     "windSpeedKt": 5,
     "windGustKt": null,
-    "visibilitySM": 2.2,
+    "visibilitySM": 1.7,
     "tempC": -2,
-    "dewpointC": -2,
-    "altimeterHpa": 1040,
+    "dewpointC": -3,
+    "altimeterHpa": 1039,
     "clouds": []
   },
   "taf": {
-    "raw": "TAF EHBK 062313Z 0700/0806 09003KT 2500 BR BKN003 PROB40 TEMPO 0700/0704 4000 BKN006 PROB30 0701/0709 0600 FG FZFG OVC000 BECMG 0709/0712 9999 NSW FEW010 SCT030 TEMPO 0711/0715 SCT006 BKN012 PROB30 TEMPO 0714/0806 6000 SCT003 BKN006 PROB30 TEMPO 0718/0806 1200 BCFG FZFG BKN003",
+    "raw": "TAF EHBK 070514Z 0706/0812 09003KT 4000 BR BKN004 PROB40 0706/0709 2000 MIFG BKN002 BECMG 0709/0712 9999 NSW SCT008 BKN025 TEMPO 0712/0724 BKN008 PROB30 TEMPO 0717/0724 2000 BR BCFG BKN003",
     "source": "aviationweather.gov Data API (EHBK)"
   }
 }
