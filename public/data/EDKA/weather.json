@@ -1,21 +1,26 @@
 {
   "icao": "EDKA",
-  "fetchedAt": "2026-12-07T15:07:21.555Z",
+  "fetchedAt": "2026-12-07T16:31:49.387Z",
   "ok": true,
-  "error": null,
+  "error": "Couldn't find the METAR line on wetter-edka.de — page layout may have changed.",
   "metar": {
-    "raw": "EDKA 071450Z AUTO 08004KT 7000 ///////// 00/00 Q1039",
-    "obsTime": "2026-12-07T15:07:00.000Z",
-    "source": "wetter-edka.de (on-field AWS, unofficial)",
-    "flightCategory": null,
-    "windDirDeg": 80,
-    "windSpeedKt": 4,
-    "windGustKt": null,
-    "visibilitySM": 4.3,
+    "raw": "METAR EHBK 071625Z AUTO VRB01KT 0650 R21/0900N FZFG VV000 M00/M01 Q1039 NOSIG",
+    "obsTime": "2026-12-07T16:25:00.000Z",
+    "source": "aviationweather.gov Data API (EHBK)",
     "tempC": 0,
-    "dewpointC": 0,
+    "dewpointC": -1,
+    "windDirDeg": "VRB",
+    "windSpeedKt": 1,
+    "windGustKt": null,
+    "visibilitySM": 0.4,
     "altimeterHpa": 1039,
-    "clouds": []
+    "flightCategory": "LIFR",
+    "clouds": [
+      {
+        "cover": "OVX",
+        "baseFt": 0
+      }
+    ]
   },
   "taf": {
     "raw": "TAF AMD EHBK 071446Z 0714/0818 21003KT 2000 BR BKN002 PROB30 TEMPO 0714/0802 6000 BKN008 BECMG 0803/0806 9999 BKN018 PROB30 0811/0818 BKN008",
