@@ -1,21 +1,26 @@
 {
   "icao": "EDKA",
-  "fetchedAt": "2026-12-07T18:08:50.116Z",
+  "fetchedAt": "2026-12-07T19:40:23.879Z",
   "ok": true,
-  "error": null,
+  "error": "Couldn't find the METAR line on wetter-edka.de — page layout may have changed.",
   "metar": {
-    "raw": "EDKA 071750Z AUTO 27003KT 240V310 0200 0150 FG ///////// M01/M01 Q1039",
-    "obsTime": "2026-12-07T18:08:00.000Z",
-    "source": "wetter-edka.de (on-field AWS, unofficial)",
-    "flightCategory": null,
-    "windDirDeg": 270,
-    "windSpeedKt": 3,
-    "windGustKt": null,
-    "visibilitySM": 0.1,
+    "raw": "METAR EHBK 071925Z AUTO 20003KT 160V220 0450 R21/0650N FZFG VV000 M01/M01 Q1038 NOSIG",
+    "obsTime": "2026-12-07T19:25:00.000Z",
+    "source": "aviationweather.gov Data API (EHBK)",
     "tempC": -1,
     "dewpointC": -1,
-    "altimeterHpa": 1039,
-    "clouds": []
+    "windDirDeg": 200,
+    "windSpeedKt": 3,
+    "windGustKt": null,
+    "visibilitySM": 0.28,
+    "altimeterHpa": 1038,
+    "flightCategory": "LIFR",
+    "clouds": [
+      {
+        "cover": "OVX",
+        "baseFt": 0
+      }
+    ]
   },
   "taf": {
     "raw": "TAF EHBK 071715Z 0718/0824 VRB02KT 0500 FG FZFG BKN000 BECMG 0720/0723 22004KT 4000 BR BKN018 PROB40 TEMPO 0723/0810 BKN008 BECMG 0803/0806 9999 NSW BECMG 0814/0817 BKN008 BECMG 0817/0820 4000 BR BKN004",
