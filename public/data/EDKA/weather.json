@@ -1,24 +1,24 @@
 {
   "icao": "EDKA",
-  "fetchedAt": "2026-12-11T22:31:35.753Z",
+  "fetchedAt": "2026-12-12T00:20:41.541Z",
   "ok": true,
   "error": null,
   "metar": {
-    "raw": "EDKA 112220Z AUTO 27008KT 9999 ///////// 05/05 Q1018",
-    "obsTime": "2026-12-11T22:31:00.000Z",
+    "raw": "EDKA 112350Z AUTO 27007KT 9999 ///////// 04/04 Q1019",
+    "obsTime": "2026-12-12T00:20:00.000Z",
     "source": "wetter-edka.de (on-field AWS, unofficial)",
     "flightCategory": null,
     "windDirDeg": 270,
-    "windSpeedKt": 8,
+    "windSpeedKt": 7,
     "windGustKt": null,
     "visibilitySM": 10,
-    "tempC": 5,
-    "dewpointC": 5,
-    "altimeterHpa": 1018,
+    "tempC": 4,
+    "dewpointC": 4,
+    "altimeterHpa": 1019,
     "clouds": []
   },
   "taf": {
-    "raw": "TAF AMD EHBK 112022Z 1120/1224 28006KT 9999 BKN006 TEMPO 1120/1122 SCT006 BKN025 BECMG 1122/1201 4000 BR BKN004 BECMG 1201/1204 2000 BKN002 PROB40 TEMPO 1206/1213 7000 SHRA FEW025CB BECMG 1210/1213 24010KT SCT015 BECMG 1215/1218 21010KT",
+    "raw": "TAF EHBK 112320Z 1200/1306 25005KT 9999 BKN003 OVC004 BECMG 1200/1203 4000 BR BKN002 PROB30 1200/1209 2000 BKN001 PROB40 TEMPO 1209/1213 7000 -SHRA BKN009 FEW020TCU BECMG 1210/1213 22012KT SCT018 BECMG 1300/1303 7000 RA BKN006 PROB30 1301/1306 4000 DZRA BKN004",
     "source": "aviationweather.gov Data API (EHBK)"
   }
 }
