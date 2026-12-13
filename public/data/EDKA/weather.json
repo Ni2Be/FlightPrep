@@ -1,28 +1,28 @@
 {
   "icao": "EDKA",
-  "fetchedAt": "2026-12-13T03:10:35.154Z",
+  "fetchedAt": "2026-12-13T04:36:34.555Z",
   "ok": true,
   "error": "Couldn't find the METAR line on wetter-edka.de — page layout may have changed.",
   "metar": {
-    "raw": "METAR EHBK 130255Z AUTO 22015KT 190V250 3800 -RADZ FEW005/// OVC006/// 06/05 Q1013",
-    "obsTime": "2026-12-13T03:00:00.000Z",
+    "raw": "METAR EHBK 130425Z AUTO 22016KT 9999 -RADZ SCT003/// OVC005/// 07/06 Q1011",
+    "obsTime": "2026-12-13T04:25:00.000Z",
     "source": "aviationweather.gov Data API (EHBK)",
-    "tempC": 6,
-    "dewpointC": 5,
+    "tempC": 7,
+    "dewpointC": 6,
     "windDirDeg": 220,
-    "windSpeedKt": 15,
+    "windSpeedKt": 16,
     "windGustKt": null,
-    "visibilitySM": 2.36,
-    "altimeterHpa": 1013,
+    "visibilitySM": 6,
+    "altimeterHpa": 1011,
     "flightCategory": "IFR",
     "clouds": [
       {
-        "cover": "FEW",
-        "baseFt": 500
+        "cover": "SCT",
+        "baseFt": 300
       },
       {
         "cover": "OVC",
-        "baseFt": 600
+        "baseFt": 500
       }
     ]
   },
