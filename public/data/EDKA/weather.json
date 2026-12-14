@@ -1,11 +1,11 @@
 {
   "icao": "EDKA",
-  "fetchedAt": "2026-12-14T00:22:48.830Z",
+  "fetchedAt": "2026-12-14T01:37:36.628Z",
   "ok": true,
   "error": null,
   "metar": {
-    "raw": "EDKA 140020Z AUTO 24010KT 9999 ///////// 06/06 Q1020",
-    "obsTime": "2026-12-14T00:22:00.000Z",
+    "raw": "EDKA 140120Z AUTO 24010KT 9999 ///////// 06/06 Q1020",
+    "obsTime": "2026-12-14T01:37:00.000Z",
     "source": "wetter-edka.de (on-field AWS, unofficial)",
     "flightCategory": null,
     "windDirDeg": 240,
