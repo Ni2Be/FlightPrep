@@ -1,21 +1,24 @@
 {
   "icao": "EDKA",
-  "fetchedAt": "2026-12-21T21:06:00.528Z",
+  "fetchedAt": "2026-12-21T22:31:23.317Z",
   "ok": true,
   "error": null,
   "metar": {
-    "raw": "EDKA 212050Z AUTO 17007KT 9999 ///////// 06/05 Q1003",
-    "obsTime": "2026-12-21T21:05:00.000Z",
+    "raw": "EDKA 212220Z AUTO 17006KT 9999 ///////// 05/04 Q1002",
+    "obsTime": "2026-12-21T22:31:00.000Z",
     "source": "wetter-edka.de (on-field AWS, unofficial)",
     "flightCategory": null,
     "windDirDeg": 170,
-    "windSpeedKt": 7,
+    "windSpeedKt": 6,
     "windGustKt": null,
     "visibilitySM": 10,
-    "tempC": 6,
-    "dewpointC": 5,
-    "altimeterHpa": 1003,
+    "tempC": 5,
+    "dewpointC": 4,
+    "altimeterHpa": 1002,
     "clouds": []
   },
-  "taf": null
+  "taf": {
+    "raw": "TAF EHBK 211724Z 2118/2224 19006KT 9999 BKN008 BECMG 2118/2120 BKN030 PROB30 TEMPO 2210/2215 7000 -RADZ BKN014 TEMPO 2215/2224 6000 -RADZ BKN005 PROB40 TEMPO 2220/2224 4000 BR BKN003",
+    "source": "aviationweather.gov Data API (EHBK)"
+  }
 }
