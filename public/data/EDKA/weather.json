@@ -1,8 +1,24 @@
 {
   "icao": "EDKA",
-  "fetchedAt": "2026-12-22T21:05:38.040Z",
-  "ok": false,
-  "error": "Couldn't find the METAR line on wetter-edka.de — page layout may have changed.",
-  "metar": null,
-  "taf": null
+  "fetchedAt": "2026-12-22T22:31:28.738Z",
+  "ok": true,
+  "error": null,
+  "metar": {
+    "raw": "EDKA 222220Z AUTO 23008KT 4000 ///////// 07/07 Q1014",
+    "obsTime": "2026-12-22T22:31:00.000Z",
+    "source": "wetter-edka.de (on-field AWS, unofficial)",
+    "flightCategory": null,
+    "windDirDeg": 230,
+    "windSpeedKt": 8,
+    "windGustKt": null,
+    "visibilitySM": 2.5,
+    "tempC": 7,
+    "dewpointC": 7,
+    "altimeterHpa": 1014,
+    "clouds": []
+  },
+  "taf": {
+    "raw": "TAF EHBK 221711Z 2218/2324 19006KT 9999 OVC007 BECMG 2218/2221 6000 BKN003 TEMPO 2220/2303 0800 FG DZ BKN000 BECMG 2303/2305 9999 NSW BKN030 BECMG 2309/2312 22012KT PROB40 TEMPO 2311/2316 7000 -RADZ BECMG 2313/2316 SCT008 BKN012",
+    "source": "aviationweather.gov Data API (EHBK)"
+  }
 }
