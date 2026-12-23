@@ -1,21 +1,34 @@
 {
   "icao": "EDKA",
-  "fetchedAt": "2026-12-23T12:09:16.416Z",
+  "fetchedAt": "2026-12-23T13:31:41.657Z",
   "ok": true,
-  "error": null,
+  "error": "Couldn't find the METAR line on wetter-edka.de — page layout may have changed.",
   "metar": {
-    "raw": "EDKA 231150Z AUTO 23015KT 9999 ///////// 07/06 Q1020",
-    "obsTime": "2026-12-23T12:09:00.000Z",
-    "source": "wetter-edka.de (on-field AWS, unofficial)",
-    "flightCategory": null,
-    "windDirDeg": 230,
-    "windSpeedKt": 15,
-    "windGustKt": null,
-    "visibilitySM": 10,
+    "raw": "METAR EHBK 231325Z AUTO 22015KT 7000 -RADZ FEW007/// BKN008/// BKN010/// 07/06 Q1020 TEMPO 9000",
+    "obsTime": "2026-12-23T13:25:00.000Z",
+    "source": "aviationweather.gov Data API (EHBK)",
     "tempC": 7,
     "dewpointC": 6,
+    "windDirDeg": 220,
+    "windSpeedKt": 15,
+    "windGustKt": null,
+    "visibilitySM": 4.35,
     "altimeterHpa": 1020,
-    "clouds": []
+    "flightCategory": "IFR",
+    "clouds": [
+      {
+        "cover": "FEW",
+        "baseFt": 700
+      },
+      {
+        "cover": "BKN",
+        "baseFt": 800
+      },
+      {
+        "cover": "BKN",
+        "baseFt": 1000
+      }
+    ]
   },
   "taf": {
     "raw": "TAF EHBK 231122Z 2312/2418 22014KT 9999 FEW016 BECMG 2313/2316 4000 -DZRA SCT004 BKN006 PROB30 2313/2319 BKN003 BECMG 2317/2320 7000 PROB40 2319/2402 22015G25KT BKN016 BECMG 2406/2409 26011KT 9999 SCT016 PROB30 TEMPO 2406/2410 7000 -RADZ BKN012",
