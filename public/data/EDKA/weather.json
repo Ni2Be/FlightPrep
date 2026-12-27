@@ -1,24 +1,24 @@
 {
   "icao": "EDKA",
-  "fetchedAt": "2026-12-27T04:31:32.643Z",
+  "fetchedAt": "2026-12-27T06:09:58.928Z",
   "ok": true,
   "error": null,
   "metar": {
-    "raw": "EDKA 270420Z AUTO 23011KT 9999 ///////// 06/04 Q1018",
-    "obsTime": "2026-12-27T04:31:00.000Z",
+    "raw": "EDKA 270550Z AUTO 24012KT 9999 ///////// 06/05 Q1018",
+    "obsTime": "2026-12-27T06:09:00.000Z",
     "source": "wetter-edka.de (on-field AWS, unofficial)",
     "flightCategory": null,
-    "windDirDeg": 230,
-    "windSpeedKt": 11,
+    "windDirDeg": 240,
+    "windSpeedKt": 12,
     "windGustKt": null,
     "visibilitySM": 10,
     "tempC": 6,
-    "dewpointC": 4,
+    "dewpointC": 5,
     "altimeterHpa": 1018,
     "clouds": []
   },
   "taf": {
-    "raw": "TAF EHBK 262320Z 2700/2806 25010KT 9999 BKN020 PROB30 TEMPO 2704/2709 7000 -SHRA FEW020CB BKN030 BECMG 2721/2723 -RADZ BKN014 TEMPO 2722/2724 6000 RADZ BKN007 PROB40 TEMPO 2723/2804 2500 DZRA BKN003 BECMG 2803/2806 BKN018",
+    "raw": "TAF EHBK 270517Z 2706/2812 24010KT 9999 BKN020 PROB30 TEMPO 2706/2709 7000 -SHRA FEW015TCU BECMG 2721/2723 -RADZ BKN014 TEMPO 2722/2724 6000 RADZ BKN007 PROB40 TEMPO 2723/2804 2500 DZRA BKN003 BECMG 2803/2806 27011KT NSW BKN018 PROB40 TEMPO 2804/2812 7000 -SHRA FEW015CB",
     "source": "aviationweather.gov Data API (EHBK)"
   }
 }
