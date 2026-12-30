@@ -1,21 +1,26 @@
 {
   "icao": "EDKA",
-  "fetchedAt": "2026-12-30T07:31:37.703Z",
+  "fetchedAt": "2026-12-30T09:07:27.567Z",
   "ok": true,
-  "error": null,
+  "error": "Couldn't find the METAR line on wetter-edka.de — page layout may have changed.",
   "metar": {
-    "raw": "EDKA 300720Z AUTO 22019KT 9999 ///////// 09/08 Q1008",
-    "obsTime": "2026-12-30T07:31:00.000Z",
-    "source": "wetter-edka.de (on-field AWS, unofficial)",
-    "flightCategory": null,
-    "windDirDeg": 220,
+    "raw": "METAR EHBK 300855Z AUTO 21019KT 9999 -RADZ OVC015/// 10/07 Q1007 TEMPO 7000 DZRA BKN014",
+    "obsTime": "2026-12-30T09:00:00.000Z",
+    "source": "aviationweather.gov Data API (EHBK)",
+    "tempC": 10,
+    "dewpointC": 7,
+    "windDirDeg": 210,
     "windSpeedKt": 19,
     "windGustKt": null,
-    "visibilitySM": 10,
-    "tempC": 9,
-    "dewpointC": 8,
-    "altimeterHpa": 1008,
-    "clouds": []
+    "visibilitySM": 6,
+    "altimeterHpa": 1007,
+    "flightCategory": "MVFR",
+    "clouds": [
+      {
+        "cover": "OVC",
+        "baseFt": 1500
+      }
+    ]
   },
   "taf": {
     "raw": "TAF EHBK 300515Z 3006/3112 22014KT 9999 SCT009 BKN012 TEMPO 3006/3023 22016G26KT 7000 RADZ BECMG 3008/3011 SCT014 BKN018 PROB40 TEMPO 3105/3109 6000 SHRA FEW020CB",
